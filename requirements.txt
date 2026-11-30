@@ -1,0 +1,7 @@
+opencv-python
+mediapipe
+insightface
+onnxruntime
+streamlit
+pandas
+numpy
